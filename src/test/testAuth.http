@@ -1,0 +1,35 @@
+### Đăng Nhập
+POST http://localhost:3000/Auth/login
+Content-Type: application/json
+
+{
+    "tendangnhap" : "nguyenvana",
+    "matkhau": "1234567"
+}
+
+### Đăng kí
+POST http://localhost:3000/Auth/register
+Content-Type: application/json
+
+{
+  "ten": "Nguyen Van A",
+  "email": "nguyenvana@example123.com",
+  "tendangnhap": "nguyenvana123",
+  "matKhau": "MatKhau@123",
+  "confirmMatKhau": "MatKhau@123",
+  "role": "client"
+}
+
+### Đăng Nhập
+POST http://localhost:3000/Auth/login
+Content-Type: application/json
+
+{
+    "tendangnhap" : "nguyenvana123",
+    "matkhau": "MatKhau@123"
+}
+
+
+### profile
+GET http://localhost:3000/Auth/profile
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NiwibmFtZSI6Ik5ndXllbiBWYW4gQSIsInJvbGVzIjoiYWRtaW4iLCJpYXQiOjE3NzQ2NDIzMjAsImV4cCI6MTc3NDY0NTkyMH0.i6eYkQAqVUFJ3dS9HvGDhkrxLZEO7cfixRuNG89NSDg
