@@ -22,6 +22,10 @@ export class AuthController {
   @UseGuards(LocalGuard)
   @Post('login')
   async logIn(@Request() req) {
+    console.log('xin choa');
+    console.log(req);
+    console.log(req.body);
+    console.log(req.user);
     const token = await this.auth.login(req.user);
     return {
       status: HttpStatus.OK,
